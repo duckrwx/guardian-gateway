@@ -1,0 +1,108 @@
+   0.145312484s  INFO prepare_target{force=false package_id=guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway) target="guardian_gateway"}: cargo::core::compiler::fingerprint: fingerprint error for guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("guardian_gateway", ["lib"], "/home/vilar/ggapp/guardian-gateway/src/lib.rs", Edition2021) }
+   0.145343791s  INFO prepare_target{force=false package_id=guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway) target="guardian_gateway"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/vilar/ggapp/guardian-gateway/target/debug/.fingerprint/guardian-gateway-573f6eced4ddd5eb/lib-guardian_gateway`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <std::io::error::Error as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::prepare_target
+   3: cargo::core::compiler::compile
+   4: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   5: cargo::ops::cargo_compile::compile_ws
+   6: cargo::ops::cargo_compile::compile_with_exec
+   7: cargo::ops::cargo_compile::compile
+   8: cargo::commands::check::exec
+   9: <cargo::cli::Exec>::exec
+  10: cargo::cli::main
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: std::rt::lang_start_internal
+  15: main
+  16: <unknown>
+  17: __libc_start_main
+  18: _start
+   0.154608364s  INFO prepare_target{force=false package_id=guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway) target="guardian_gateway"}: cargo::core::compiler::fingerprint: fingerprint error for guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("guardian_gateway", ["lib"], "/home/vilar/ggapp/guardian-gateway/src/lib.rs", Edition2021) }
+   0.154635520s  INFO prepare_target{force=false package_id=guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway) target="guardian_gateway"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/vilar/ggapp/guardian-gateway/target/debug/.fingerprint/guardian-gateway-1ec0a5f3753230ae/test-lib-guardian_gateway`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <std::io::error::Error as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::prepare_target
+   3: cargo::core::compiler::compile
+   4: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   5: cargo::ops::cargo_compile::compile_ws
+   6: cargo::ops::cargo_compile::compile_with_exec
+   7: cargo::ops::cargo_compile::compile
+   8: cargo::commands::check::exec
+   9: <cargo::cli::Exec>::exec
+  10: cargo::cli::main
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: std::rt::lang_start_internal
+  15: main
+  16: <unknown>
+  17: __libc_start_main
+  18: _start
+   0.155208565s  INFO prepare_target{force=false package_id=guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway) target="guardian-gateway"}: cargo::core::compiler::fingerprint: fingerprint error for guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway)/Check { test: false }/TargetInner { name: "guardian-gateway", doc: true, ..: with_path("/home/vilar/ggapp/guardian-gateway/src/main.rs", Edition2021) }
+   0.155230569s  INFO prepare_target{force=false package_id=guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway) target="guardian-gateway"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/vilar/ggapp/guardian-gateway/target/debug/.fingerprint/guardian-gateway-a0b8bf60809b90a7/bin-guardian-gateway`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <std::io::error::Error as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::prepare_target
+   3: cargo::core::compiler::compile
+   4: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   5: cargo::ops::cargo_compile::compile_ws
+   6: cargo::ops::cargo_compile::compile_with_exec
+   7: cargo::ops::cargo_compile::compile
+   8: cargo::commands::check::exec
+   9: <cargo::cli::Exec>::exec
+  10: cargo::cli::main
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: std::rt::lang_start_internal
+  15: main
+  16: <unknown>
+  17: __libc_start_main
+  18: _start
+   0.155704651s  INFO prepare_target{force=false package_id=guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway) target="guardian-gateway"}: cargo::core::compiler::fingerprint: fingerprint error for guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway)/Check { test: true }/TargetInner { name: "guardian-gateway", doc: true, ..: with_path("/home/vilar/ggapp/guardian-gateway/src/main.rs", Edition2021) }
+   0.155729043s  INFO prepare_target{force=false package_id=guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway) target="guardian-gateway"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/vilar/ggapp/guardian-gateway/target/debug/.fingerprint/guardian-gateway-c2a783b64de0e5d5/test-bin-guardian-gateway`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: <std::io::error::Error as anyhow::context::ext::StdError>::ext_context::<alloc::string::String>
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::prepare_target
+   3: cargo::core::compiler::compile
+   4: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   5: cargo::ops::cargo_compile::compile_ws
+   6: cargo::ops::cargo_compile::compile_with_exec
+   7: cargo::ops::cargo_compile::compile
+   8: cargo::commands::check::exec
+   9: <cargo::cli::Exec>::exec
+  10: cargo::cli::main
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: std::rt::lang_start_internal
+  15: main
+  16: <unknown>
+  17: __libc_start_main
+  18: _start
+    Checking guardian-gateway v0.1.0 (/home/vilar/ggapp/guardian-gateway)
+error: could not compile `guardian-gateway` (lib test) due to 7 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `guardian-gateway` (lib) due to 146 previous errors
